@@ -35,7 +35,7 @@
     "ajv": "^7.0.3",
     "json-schema": "^0.2.5",
     "lodash": "^4.17.15",
-    "uuid": "^8.0.0",
+    "uuid": "^14.0.1",
     "yup": "^0.29.3"
   },
   "devDependencies": {
